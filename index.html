@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chilevisión Player</title>
+<title>DantePlayer</title>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI, Arial,sans-serif;}
@@ -23,7 +23,7 @@ a{color:#8bdc65;text-decoration:none;}
 </head>
 <body>
 <header>
-<div class="logo">Chilevisión</div>
+<div class="logo">.</div>
 <div class="live">EN VIVO</div>
 <div id="clock"></div>
 </header>
@@ -77,7 +77,7 @@ if(!window.blob)return;
 const url=URL.createObjectURL(window.blob);
 const a=document.createElement('a');
 a.href=url;
-a.download="chilevision.webm";
+a.download="video.webm";
 a.click();
 }
 </script>
